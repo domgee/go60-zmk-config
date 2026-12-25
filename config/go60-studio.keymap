@@ -32,5 +32,37 @@
         studio_3 {
             status = "reserved";
         };
+
+        studio_4 {
+            status = "reserved";
+        };
+
+        studio_5 {
+            status = "reserved";
+        };
+
+        studio_6 {
+            status = "reserved";
+        };
+
+        studio_7 {
+            status = "reserved";
+        };
+
+        studio_8 {
+            status = "reserved";
+        };
+
+        studio_9 {
+            status = "reserved";
+        };
+
+        studio_10 {
+            status = "reserved";
+        };
+
+        studio_11 {
+            status = "reserved";
+        };
     };
 };
